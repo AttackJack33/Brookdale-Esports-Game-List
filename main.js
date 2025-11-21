@@ -1,7 +1,7 @@
 async function loadSheet() {
-    const sheetId = "1UXyzlgExcWtDp3X8eYIhPJXZ2CvT5SsY-A8JrKyf5zk";
-    const apiKey = "AIzaSyDIhzlZnBtwxUB49Ph37ZCzJ5fvN_Sw_MI";
-    const range = "Sheet1!A1:E100";   // <-- adjust range as needed
+    const sheetId = "";
+    const apiKey = "";
+    const range = "";   // <-- adjust range as needed
 
     const url = `https://sheets.googleapis.com/v4/spreadsheets/${sheetId}/values/${range}?key=${apiKey}`;
     const response = await fetch(url);
@@ -22,4 +22,5 @@ async function loadSheet() {
         table.appendChild(tr);
     });
 }
+
 renderSheet();
